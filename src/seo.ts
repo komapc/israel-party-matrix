@@ -18,12 +18,12 @@ const SITE_NAME: Text = {
 };
 
 const MATRIX_TITLE: Text = {
-  en: 'Israel Election 2026 (27 Oct): How the Parties Compare on 13 Issues',
-  ru: 'Выборы в Израиле 2026 (27 октября): позиции партий по 13 ключевым вопросам',
-  uk: 'Вибори в Ізраїлі 2026 (27 жовтня): позиції партій щодо 13 ключових питань',
-  be: 'Выбары ў Ізраілі 2026 (27 кастрычніка): пазіцыі партый па 13 ключавых пытаннях',
-  he: 'בחירות 2026 (27 באוקטובר): עמדות המפלגות ב־13 נושאים מרכזיים',
-  eo: 'Israelaj elektoj 2026 (27-a de oktobro): la partioj pri 13 ĉefaj temoj',
+  en: 'Israel Election 2026: How the Parties Compare on 13 Issues',
+  ru: 'Выборы в Израиле 2026: позиции партий по 13 вопросам',
+  uk: 'Вибори в Ізраїлі 2026: позиції партій щодо 13 питань',
+  be: 'Выбары ў Ізраілі 2026: пазіцыі партый па 13 пытаннях',
+  he: 'בחירות 2026: עמדות המפלגות ב־13 נושאים מרכזיים',
+  eo: 'Israelaj elektoj 2026: la partioj pri 13 ĉefaj temoj',
 };
 
 const MATRIX_DESC: Text = {
